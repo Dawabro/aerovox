@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aerovox privacy policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="../">Aerovox</a>
+  <nav><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav>
+</header>
+<main>
+<h1>Aerovox privacy policy</h1>
+<p class="updated"><em>Last updated: December 10, 2026</em></p>
+
+<p>Aerovox is built by David W. Brown. It has no accounts, no analytics, no
+advertising and no tracking. Aerovox's one server passes radio text on to
+Anthropic and Google (below) and keeps no copy of it; it keeps only usage
+totals and the free-flight records described below.</p>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li><strong>Your voice.</strong> Push-to-talk audio is turned into text on your device by
+  Apple's on-device speech recognition. The audio is never uploaded.</li>
+  <li><strong>Your flights.</strong> Flight plans, transcripts, grades and flight logs are
+  stored on your device. A flight log leaves only if you share it with the
+  LOG button.</li>
+  <li><strong>Your settings.</strong> The X-Plane address, push-to-talk button and other
+  settings are stored on your device.</li>
+</ul>
+
+<h2>What leaves your device, and why</h2>
+<div class="table">
+<table>
+  <thead><tr><th>What</th><th>Where it goes</th><th>When</th></tr></thead>
+  <tbody>
+    <tr><td>Radio settings and requests for sim data</td><td>The computer running X-Plane, on your local network, at the address you enter</td><td>While connected to the sim</td></tr>
+    <tr><td>Airport codes (e.g. KDAL)</td><td>aviationweather.gov (US National Weather Service), for current weather reports</td><td>During a flight, while X-Plane flies real-world weather</td></tr>
+    <tr><td>The text of a radio call the app can't understand on its own, the controllers' words, and the names of the facilities, airports and fixes involved</td><td>Anthropic (Claude), to understand unusual calls and word the controllers' replies naturally</td><td>During ATC flights</td></tr>
+    <tr><td>With each call the app can't understand on its own: a short summary of the simulated flight (callsign, aircraft type, departure and destination, route, filed and assigned altitudes, squawk code, runways, taxi route, and the simulated aircraft's altitude, speed and distance from those airports)</td><td>Anthropic (Claude), so a controller can answer a question or remark from the facts of the flight</td><td>During ATC flights</td></tr>
+    <tr><td>The controller's words</td><td>Google Cloud Text-to-Speech (its Gemini-TTS and Chirp 3 HD voices), to make the controller's voice</td><td>During ATC flights</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><strong>How it gets there.</strong> These requests go through Aerovox's server, which
+passes them to Anthropic and Google under Aerovox's accounts.</p>
+
+<p>Anthropic's and Google's privacy policies cover what they receive. Aerovox
+sends them no account details, device ID or location: the flight details
+above are your simulated aircraft's, never your phone's. The callsign is the
+one you file, and it is part of the radio text.</p>
+
+<p><strong>Aerovox's server</strong> runs on Google Firebase. It checks, through Apple's App
+Attest and Firebase App Check, that a request comes from a genuine copy of the
+app, and that it is paid for by a subscription or a free flight (below). It
+keeps running totals of what each subscription or free flight has used, by
+day and by month, to keep use within fair limits; each total is deleted a week
+after its day, month or flight ends. Like any web server, Google's hosting
+keeps a standard log of each request (time, IP address, result) for about 30
+days. The server keeps nothing else and never logs the radio text or the
+flight details.</p>
+
+<h2>Subscription and free flights</h2>
+<ul>
+  <li><strong>Paying.</strong> Apple handles the subscription and the payment. Aerovox never
+  sees your card, your name or your Apple Account.</li>
+  <li><strong>Checking the subscription.</strong> With each request, the app sends the App
+  Store's signed record of your Aerovox Pro subscription: which plan, when it
+  started and ends, and the App Store's transaction number. The server checks
+  Apple's signature and files the month's usage total under that transaction
+  number, so your iPhone and iPad share one subscription.</li>
+  <li><strong>Free flights.</strong> To count your two free flights, the app asks Apple's
+  DeviceCheck service for a one-time token, and the server uses it to ask
+  Apple to mark this device's free flights as used. Apple keeps that mark for
+  the device; the server never receives a device identifier. The server keeps,
+  under the random number the app makes for itself, how many free flights it
+  has used and when the first began, deleted 60 days later, and a record of
+  each free flight, deleted a week after it ends.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Local Network:</strong> to reach X-Plane on your computer.</li>
+  <li><strong>Microphone and Speech Recognition:</strong> for push-to-talk, recognized on
+  device.</li>
+</ul>
+
+<p>You can turn any of these off in iOS Settings. The app keeps working without
+them, but it can't link to the sim or hear calls.</p>
+
+<h2>Children</h2>
+<p>Aerovox is not directed at children and collects no data from anyone.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date.
+Questions: [contact email].</p>
+</main>
+<footer>Aerovox · <a href="../support/">Support</a></footer>
+</body>
+</html>

@@ -24,8 +24,10 @@ For a problem during a flight, attach the flight log (on the ATC page, tap
   <li>An iPhone or iPad on iOS 26.1 or later.</li>
   <li>X-Plane 12 on a Mac, Windows or Linux computer, on the <strong>same Wi-Fi</strong> as
   the phone. Guest networks often block devices from talking to each other.</li>
-  <li>US airports. Airports, procedures and frequencies come from X-Plane's own
-  US data, which may lag current charts.</li>
+  <li>US airports. Airports, procedures and frequencies come from <strong>your own
+  X-Plane 12</strong>, read from a folder you share on your network (below). They
+  match your X-Plane's FMS, including a Navigraph cycle if you've installed one,
+  and may lag current charts if you haven't.</li>
 </ul>
 
 <h2>Connect to X-Plane</h2>
@@ -41,6 +43,88 @@ For a problem during a flight, attach the flight log (on the ATC page, tap
   <li>The header turns green when the link is up. The app remembers the address.</li>
 </ol>
 <p>No sim nearby? Tap the header and choose <strong>TRY THE SAMPLE FLIGHT</strong>.</p>
+
+<h2 id="nav-data">Share your X-Plane nav data</h2>
+<p>Aerovox's controllers use the airports, procedures and frequencies from your
+own X-Plane 12, so they match what your FMS shows. Aerovox doesn't include them;
+you share your X-Plane 12 folder on your network once, and the app reads it from
+there. It only reads the folder and never changes anything in it. The sample
+flight (Dallas Love Field to Shreveport) works without this.</p>
+
+<h3>1. Share the X-Plane 12 folder</h3>
+<p><strong>On a Mac</strong></p>
+<ol>
+  <li>Open <strong>System Settings › General › Sharing</strong> and turn on <strong>File Sharing</strong>.</li>
+  <li>Click the <strong>ⓘ</strong> next to File Sharing. Under Shared Folders, click
+  <strong>+</strong> and choose your <strong>X-Plane 12</strong> folder (the one that holds the
+  X-Plane app, Resources and Global Scenery).</li>
+  <li>Click <strong>Options…</strong> and make sure <strong>Share files and folders using SMB</strong>
+  is on, and click <strong>Done</strong>. (If the phone later won't accept your password, come
+  back here and tick your account under <strong>Windows File Sharing</strong>.)</li>
+  <li>Turn on <strong>File Sharing</strong> at the top of the same window if it isn't on yet,
+  and click <strong>Done</strong>.</li>
+</ol>
+<p><strong>On Windows</strong></p>
+<ol>
+  <li>Make sure your Wi-Fi network is set to <strong>Private</strong>: Settings › Network &amp;
+  internet › Wi-Fi › your network › Network profile type.</li>
+  <li>Right-click your <strong>X-Plane 12</strong> folder › <strong>Properties › Sharing ›
+  Advanced Sharing</strong>, tick <strong>Share this folder</strong>, and click OK. Read
+  permission is enough.</li>
+  <li>To connect, the phone uses the name and password you sign in to Windows
+  with. With a Microsoft account, that's its email address and password (not
+  your PIN).</li>
+</ol>
+<p><strong>On Linux:</strong> share the X-Plane 12 folder with Samba (read-only is enough)
+and connect to it the same way.</p>
+
+<h3>2. Connect the phone to your computer</h3>
+<ol>
+  <li>On the phone, open the <strong>Files</strong> app › <strong>Browse</strong>, tap
+  <strong>•••</strong> at the top, then <strong>Connect to Server</strong>.</li>
+  <li>Type <strong>smb://</strong> followed by the computer's IP, the same one you
+  entered to connect to X-Plane (for example <strong>smb://192.168.1.24</strong>), and
+  tap <strong>✓</strong>.</li>
+  <li>Choose <strong>Registered User</strong> and enter your computer's user name and
+  password. The computer now appears in the Browse list.</li>
+</ol>
+
+<h3>3. Choose the folder in Aerovox</h3>
+<ol>
+  <li>On the ATC page, tap <strong style="white-space: nowrap">CHOOSE X-PLANE FOLDER</strong>. (Later, it's also in ATC
+  Setup › Nav Data.)</li>
+  <li>In the Browse list, tap your computer, and open the
+  <strong>X-Plane 12</strong> folder. Tap <strong>Open</strong> while you're inside it.</li>
+  <li>Aerovox imports the nav data, with a percentage on screen. The first import
+  reads about 500 MB from your computer, so it takes a while over Wi-Fi: keep
+  Aerovox open until it finishes. When it's done, the ATC page shows the flight
+  plan form and ATC Setup shows the data cycle.</li>
+</ol>
+<p>Your phone needs about 100 MB free. The imported data stays on the phone, so
+flights work even when the computer isn't reachable.</p>
+
+<h3>Updates</h3>
+<p>Each time Aerovox opens or comes back to the front, it checks the folder. When
+X-Plane updates or you install a new Navigraph cycle, it imports the new data by
+itself. If the computer is asleep or away, it keeps using the last import. To
+import again by hand, use <strong>Import Again</strong> in ATC Setup › Nav Data.</p>
+
+<h3>If something goes wrong</h3>
+<ul>
+  <li><strong>X-PLANE FOLDER NOT REACHABLE:</strong> wake the computer, check the phone is on
+  the same Wi-Fi, and make sure the folder is still shared. Then tap
+  <strong>TRY AGAIN</strong>.</li>
+  <li><strong>NOT THE X-PLANE FOLDER:</strong> you chose a folder inside X-Plane, or a
+  different one. Choose the X-Plane 12 folder itself, the one that holds X-Plane,
+  Resources and Global Scenery.</li>
+  <li><strong>IMPORT FAILED</strong> saying the connection dropped: keep the phone awake and
+  near the router, then tap <strong>TRY AGAIN</strong>. The last good import stays in use
+  meanwhile.</li>
+  <li><strong>Not enough free space on this phone:</strong> free up about 100 MB and try again.</li>
+  <li><strong>Files won't connect:</strong> check the IP and that file sharing is on. On a Mac,
+  tick your account under Windows File Sharing (step 1). On Windows, check the
+  network is Private.</li>
+</ul>
 
 <h2>Free flights and Aerovox Pro</h2>
 <p>Linking to X-Plane and using the radios are free. Filing a plan or calling a
